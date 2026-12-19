@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #171717;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #262626;
+  --color-on-primary-container: #ffffff;
+  --color-secondary: #404040;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #e5e5e5;
+  --color-on-secondary-container: #171717;
+  --color-tertiary: #525252;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #ebebeb;
+  --color-on-tertiary-container: #171717;
+  --color-error: #171717;
+  --color-on-error: #ffffff;
+  --color-error-container: #e5e5e5;
+  --color-on-error-container: #171717;
+  --color-background: #fafafa;
+  --color-on-background: #171717;
+  --color-surface: #fafafa;
+  --color-surface-dim: #d4d4d4;
+  --color-surface-bright: #ffffff;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f5f5f5;
+  --color-surface-container: #efefef;
+  --color-surface-container-high: #e5e5e5;
+  --color-surface-container-highest: #dcdcdc;
+  --color-on-surface: #171717;
+  --color-surface-variant: #e5e5e5;
+  --color-on-surface-variant: #404040;
+  --color-outline: #6b6b6b;
+  --color-outline-variant: #c4c4c4;
+  --color-inverse-surface: #171717;
+  --color-inverse-on-surface: #f5f5f5;
+  --color-inverse-primary: #e5e5e5;
+
+  --radius-sm: 3.777px;
+  --radius-DEFAULT: 9.889px;
+  --radius-md: 12.224px;
+  --radius-lg: 19.776px;
+  --radius-xl: 25.888px;
+
+  --spacing-gutter-xs: 6.111px;
+  --spacing-gutter-sm: 9.889px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 25.888px;
+  --spacing-gutter-xl: 41.888px;
+  --spacing-section: 67.777px;
+  --spacing-page-margin: 25.888px;
+
+  --font-display: "IBM Plex Sans Thai", sans-serif;
+  --font-headline: "IBM Plex Sans Thai", sans-serif;
+  --font-title: "IBM Plex Sans Thai", sans-serif;
+  --font-body: "IBM Plex Sans Thai", sans-serif;
+  --font-label: "IBM Plex Sans Thai", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --transition-duration-state: 124ms;
+  --transition-duration-surface: 262ms;
+  --ease-state: ease-out;
+  --ease-surface: cubic-bezier(0.2, 0, 0, 1);
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #fafafa;
+    color: #171717;
+    font-family: "IBM Plex Sans Thai", sans-serif;
+  }
+
+  button,
+  a,
+  select,
+  input {
+    font-family: inherit;
+  }
+}
+
+/* Custom sleek range slider for portion calculator */
+input[type="range"].paw-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 9999px;
+  background: #dcdcdc;
+  outline: none;
+}
+
+input[type="range"].paw-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: #171717;
+  border: 2px solid #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+  transition: transform 124ms ease-out;
+}
+
+input[type="range"].paw-range::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+}
+
+input[type="range"].paw-range::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: #171717;
+  border: 2px solid #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+}
